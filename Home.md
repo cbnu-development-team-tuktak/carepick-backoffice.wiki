@@ -11,3 +11,6 @@
 
 ### **📌 개요**  
 - [✏️ 프로젝트 개요](https://github.com/cbnu-development-team-tuktak/carepick-backoffice/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
+
+### 📑 페이지 정보
+- [📄 페이지 항목]
