@@ -1,8 +1,7 @@
 # 🖥️ 케어픽 대시보드 위키  
 
 ## 📌 프로젝트 소개  
-케어픽 대시보드는 **백엔드와 연동하여 병원/의사/질병/증상 정보를 사용자에게 제공**하는 대시보드 애플리케이션입니다.  
-설명은 사용자가 작성해주세요.
+케어픽 대시보드는 개발자가 DB의 **병원/의사/질병/증상 정보**를 조회 및 수정을 할 수 있는 웹 애플리케이션입니다. 
 
 자세한 내용은 👉 **[프로젝트 개요](#프로젝트-개요)** 페이지를 참고하세요.
 
@@ -30,12 +29,3 @@
 
 ### **💬 기타**
 - [❓ 자주 묻는 질문 (Q&A)](https://github.com/cbnu-development-team-tuktak/carepick-backend/wiki/%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8-(Q&A))
-
-## 🚀 실행 방법 (Quick Start)  
-
-### 환경 설정
-먼저 프로젝트를 클론한 후, 해당 프로젝트의 디렉토리로 이동합니다.
-
-```bash
-git clone https://github.com/cbnu-development-team-tuktak/carepick-dashboard.git
-cd carepick-dashboard
